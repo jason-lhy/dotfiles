@@ -5,8 +5,11 @@
   home.homeDirectory = "/Users/${user}";
   home.stateVersion = "24.11";
 
-  # Foundation canary only. Expand after the first switch and rollback are proven.
+  # Portable user and Hermes runtime tools. Mutable Hermes state stays outside Nix.
   home.packages = with pkgs; [
+    ffmpeg
+    gh
+    himalaya
     jq
     mise
   ];
