@@ -16,9 +16,11 @@
 - `steipete/tap/remindctl`
 - `summarize`
 - `swift-format`
+- `treehouse`
 
 ## Homebrew casks
 - `1password-cli`
+- `antigravity-cli`
 - `codex`
 - `ghostty`
 - `ngrok`
