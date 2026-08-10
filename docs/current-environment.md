@@ -12,7 +12,6 @@
 - `cocoapods`
 - `espeak-ng`
 - `ffmpeg`
-- `fish`
 - `gemini-cli`
 - `gh`
 - `herdr`
@@ -30,7 +29,6 @@
 ## Homebrew casks
 - `1password-cli`
 - `codex`
-- `codexbar`
 - `ghostty`
 - `ngrok`
 - `pearcleaner`
@@ -39,11 +37,9 @@
 
 ## Homebrew taps
 - `anomalyco/tap`
-- `antoniorodr/memo`
 - `facebook/fb`
 - `openclaw/tap`
 - `steipete/tap`
-- `yakitrak/yakitrak`
 
 ## mise tools
     bun   1.3.10            ~/.config/mise/config.toml  latest

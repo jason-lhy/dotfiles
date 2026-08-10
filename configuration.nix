@@ -30,11 +30,9 @@
     };
     taps = [
       "anomalyco/tap"
-      "antoniorodr/memo"
       "facebook/fb"
       "openclaw/tap"
       "steipete/tap"
-      "yakitrak/yakitrak"
     ];
     brews = [
       "agent-browser"
@@ -43,7 +41,6 @@
       "cloudflared"
       "cocoapods"
       "espeak-ng"
-      "fish"
       "gemini-cli"
       "herdr"
       "libolm"
@@ -56,11 +53,8 @@
     casks = [
       "1password-cli"
       "codex"
-      "codexbar"
       "ghostty"
       "ngrok"
-      "pearcleaner"
-      "raycast"
       "zed"
     ];
   };
