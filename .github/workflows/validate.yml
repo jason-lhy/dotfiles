@@ -1,0 +1,33 @@
+name: Validate
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  static:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check shell syntax
+        run: |
+          bash -n bootstrap.sh rebuild.sh scripts/*.sh tests/*.sh
+      - name: Check whitespace
+        run: git diff --check
+      - name: Check for committed secrets
+        run: tests/check-secrets.sh
+
+  nix:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: DeterminateSystems/nix-installer-action@v22
+      - name: Evaluate flake
+        run: nix flake check --no-build
