@@ -21,6 +21,10 @@ jobs:
         run: git diff --check
       - name: Check for committed secrets
         run: tests/check-secrets.sh
+      - name: Scan repository history for secrets
+        run: |
+          brew install gitleaks
+          gitleaks git --redact .
 
   nix:
     runs-on: macos-15
@@ -31,3 +35,5 @@ jobs:
       - uses: DeterminateSystems/nix-installer-action@v22
       - name: Evaluate flake
         run: nix flake check --no-build
+      - name: Evaluate Darwin system closure
+        run: nix build .#darwinConfigurations.mac-mini.system --dry-run
