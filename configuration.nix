@@ -37,17 +37,13 @@
     brews = [
       "agent-browser"
       "anomalyco/tap/opencode"
-      "awscli"
-      "cloudflared"
       "cocoapods"
-      "espeak-ng"
       "herdr"
       "libolm"
       "node@22"
       "rtk"
       "summarize"
       "swift-format"
-      "watchman"
     ];
     casks = [
       "1password-cli"
