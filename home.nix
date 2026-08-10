@@ -19,7 +19,7 @@
 
   programs.zsh = {
     enable = true;
-    enableCompletion = true;
+    enableCompletion = false;
     initContent = ''
       eval "$(${pkgs.mise}/bin/mise activate zsh)"
     '';

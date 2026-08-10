@@ -11,6 +11,9 @@
   users.users.${user}.home = "/Users/${user}";
   system.stateVersion = 6;
 
+  # Keep the global shell minimal; Home Manager only activates mise.
+  programs.zsh.enableCompletion = false;
+
   nix-homebrew = {
     enable = true;
     inherit user;
