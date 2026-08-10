@@ -5,6 +5,9 @@
   home.homeDirectory = "/Users/${user}";
   home.stateVersion = "24.11";
 
+  # User-installed launchers such as Hermes live here.
+  home.sessionPath = [ "$HOME/.local/bin" ];
+
   # Portable user and Hermes runtime tools. Mutable Hermes state stays outside Nix.
   home.packages = with pkgs; [
     ffmpeg
