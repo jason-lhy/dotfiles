@@ -5,4 +5,4 @@
 - Homebrew cleanup must remain disabled during migration. Do not introduce `cleanup = "zap"`.
 - Ghostty is the terminal. mise owns project/runtime versions.
 - Keep zsh minimal: preserve mise activation and add features only for demonstrated needs.
-- Run `tests/check-secrets.sh`, shell syntax checks, `git diff --check`, and `nix flake check` before pushing.
+- Run `tests/check-secrets.sh`, `gitleaks git --redact .` when available, shell syntax checks, `git diff --check`, and both Nix validation commands from the README before pushing.
