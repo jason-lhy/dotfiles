@@ -7,10 +7,8 @@
 ## Homebrew formulae (top-level)
 - `agent-browser`
 - `anomalyco/tap/opencode`
-- `awscli`
 - `cloudflared`
 - `cocoapods`
-- `espeak-ng`
 - `herdr`
 - `libolm`
 - `node@22`
@@ -19,7 +17,6 @@
 - `steipete/tap/remindctl`
 - `summarize`
 - `swift-format`
-- `watchman`
 
 ## Homebrew casks
 - `1password-cli`
