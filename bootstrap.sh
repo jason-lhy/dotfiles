@@ -10,7 +10,12 @@ if [[ "$(id -un)" != "jasonliu" ]]; then
 fi
 
 if ! command -v nix >/dev/null 2>&1; then
-  curl --proto '=https' --tlsv1.2 -sSf -L https://install.determinate.systems/nix     | sh -s -- install --no-confirm
+  installer="$(mktemp -t determinate-nix-installer.XXXXXX)"
+  trap 'rm -f "$installer"' EXIT
+  curl --proto '=https' --tlsv1.2 -sSfL \
+    https://install.determinate.systems/nix \
+    -o "$installer"
+  sh "$installer" install --no-confirm
   # shellcheck disable=SC1091
   . /nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh
 fi
@@ -20,5 +25,11 @@ ln -sfn "$DIR" /Users/jasonliu/.dotfiles
 nix flake check "$DIR"
 nix build "$DIR#darwinConfigurations.${HOST}.system" --dry-run
 
-NIX_BIN="$(command -v nix)"
-sudo "$NIX_BIN" run github:nix-darwin/nix-darwin/nix-darwin-26.05#darwin-rebuild --   switch --flake "$DIR#${HOST}"
+NIX_BIN="/nix/var/nix/profiles/default/bin/nix"
+if [[ ! -x "$NIX_BIN" ]]; then
+  echo "Expected Nix executable not found at $NIX_BIN" >&2
+  exit 1
+fi
+sudo /nix/var/nix/profiles/default/bin/nix run \
+  github:nix-darwin/nix-darwin/nix-darwin-26.05#darwin-rebuild -- \
+  switch --flake "$DIR#${HOST}"

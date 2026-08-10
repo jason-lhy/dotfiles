@@ -21,6 +21,7 @@
   homebrew = {
     enable = true;
     onActivation = {
+      cleanup = "none";
       autoUpdate = false;
       upgrade = false;
     };
@@ -47,7 +48,6 @@
       "himalaya"
       "libolm"
       "llama.cpp"
-      "mise"
       "neovim"
       "node@22"
       "pandoc"

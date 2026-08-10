@@ -17,8 +17,9 @@ This branch is a non-destructive foundation. The Homebrew lists mirror the exist
 ## Validate without applying
 
 ```sh
-bash -n bootstrap.sh rebuild.sh scripts/*.sh
-./scripts/check-secrets.sh
+bash -n bootstrap.sh rebuild.sh scripts/*.sh tests/*.sh
+./tests/check-secrets.sh
+git diff --check
 nix flake check --no-build
 nix build .#darwinConfigurations.mac-mini.system --dry-run
 ```
