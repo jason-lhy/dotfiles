@@ -65,7 +65,6 @@
       "codex"
       "codexbar"
       "ghostty"
-      "libreoffice"
       "ngrok"
       "pearcleaner"
       "raycast"
