@@ -7,7 +7,6 @@
 ## Homebrew formulae (top-level)
 - `agent-browser`
 - `anomalyco/tap/opencode`
-- `cloudflared`
 - `cocoapods`
 - `herdr`
 - `libolm`
