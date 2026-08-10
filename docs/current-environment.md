@@ -2,7 +2,7 @@
 
 ## Platform
 - Architecture: `arm64`
-- Host: `Leileis-Mac-mini`
+- Host: `mac-mini`
 
 ## Homebrew formulae (top-level)
 - `agent-browser`
@@ -24,6 +24,8 @@
 - `node@22`
 - `pandoc`
 - `rtk`
+- `steipete/tap/peekaboo`
+- `steipete/tap/remindctl`
 - `summarize`
 - `swift-format`
 - `tmux`
@@ -34,7 +36,6 @@
 - `codex`
 - `codexbar`
 - `ghostty`
-- `libreoffice`
 - `ngrok`
 - `pearcleaner`
 - `raycast`
