@@ -44,9 +44,11 @@
       "rtk"
       "summarize"
       "swift-format"
+      "treehouse"
     ];
     casks = [
       "1password-cli"
+      "antigravity-cli"
       "codex"
       "ghostty"
       "ngrok"
