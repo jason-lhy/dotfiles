@@ -41,7 +41,6 @@
       "cloudflared"
       "cocoapods"
       "espeak-ng"
-      "gemini-cli"
       "herdr"
       "libolm"
       "node@22"
