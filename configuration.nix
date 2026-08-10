@@ -51,13 +51,10 @@
       "himalaya"
       "libolm"
       "llama.cpp"
-      "neovim"
       "node@22"
-      "pandoc"
       "rtk"
       "summarize"
       "swift-format"
-      "tmux"
       "watchman"
     ];
     casks = [
@@ -68,6 +65,7 @@
       "ngrok"
       "pearcleaner"
       "raycast"
+      "zed"
     ];
   };
 }

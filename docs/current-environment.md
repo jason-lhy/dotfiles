@@ -19,16 +19,12 @@
 - `himalaya`
 - `libolm`
 - `llama.cpp`
-- `mise`
-- `neovim`
 - `node@22`
-- `pandoc`
 - `rtk`
 - `steipete/tap/peekaboo`
 - `steipete/tap/remindctl`
 - `summarize`
 - `swift-format`
-- `tmux`
 - `watchman`
 
 ## Homebrew casks
@@ -39,6 +35,7 @@
 - `ngrok`
 - `pearcleaner`
 - `raycast`
+- `zed`
 
 ## Homebrew taps
 - `anomalyco/tap`
