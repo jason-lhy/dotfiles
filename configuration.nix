@@ -14,6 +14,9 @@
   nix-homebrew = {
     enable = true;
     inherit user;
+    # One-time adoption of the existing /opt/homebrew repository. Installed
+    # packages and taps are preserved; cleanup remains disabled below.
+    autoMigrate = true;
   };
 
   # Transitional inventory: declare what is already installed, but never remove
